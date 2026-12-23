@@ -11,6 +11,7 @@
 
 <!-- [[`Paper`](https://ieeexplore.ieee.org/document/10608167)] -->
 [![Paper](assets/badges/paper.svg)](https://ieeexplore.ieee.org/document/10608167)
+[![中文版](https://img.shields.io/badge/Paper-中文版-c0392b.svg)](paper/SEPNet-zh.pdf)
 [![Dataset](assets/badges/dataset.svg)](https://drive.google.com/drive/folders/1y1T-2mF4d4x_05S-fR8z-t3N1Xl5Zz7V?usp=sharing)
 [![Checkpoint](assets/badges/checkpoint.svg)](https://mbzuaiac-my.sharepoint.com/:u:/g/personal/tong_wang_mbzuai_ac_ae/ET9u--Dah4JMhKeeJb9dGqcBd6kC9Vx1rSREPq7RqU5qzQ?e=GYPNCN)
 [![Prediction Maps](assets/badges/prediction-maps.svg)](https://mbzuaiac-my.sharepoint.com/:u:/g/personal/tong_wang_mbzuai_ac_ae/EXz63_SesOxLh6VKyIDdLJQBd5pp0987i5qVijbH4KIG4w?e=rjQB7d)
