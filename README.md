@@ -10,6 +10,7 @@
 <small><span style="color:#E63946; font-weight:bold;">*</span> indicates corresponding authors</small>
 
 <!-- [[`Paper`](https://ieeexplore.ieee.org/document/10608167)] -->
+[![Project Page](assets/badges/project-page.svg)](https://wangtong627.github.io/SEPNet/)
 [![Paper](assets/badges/paper.svg)](https://ieeexplore.ieee.org/document/10608167)
 [![中文版](https://img.shields.io/badge/Paper-中文版-c0392b.svg)](paper/SEPNet-zh.pdf)
 [![Dataset](assets/badges/dataset.svg)](https://drive.google.com/drive/folders/1y1T-2mF4d4x_05S-fR8z-t3N1Xl5Zz7V?usp=sharing)
